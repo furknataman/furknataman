@@ -43,7 +43,7 @@ I design automation pipelines where multiple AI models (Gemini, Claude, GPT) wor
 |-----|-----------|--------------|
 | **Solvy** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6472479160) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.solvy.solvy) | AI-powered question bank for Turkish university exams |
 | **EYS** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id417375042) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.eyuboglu.eys) | School management system for Eyüboğlu |
-| **Iftar Time** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6758135869) | Islamic companion app · 12 languages · Apple TV |
+| **Iftar Time** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6758135869) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.solvy.iftarvakti) | Islamic companion app · 20 languages · Apple TV |
 | **Suich** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6747198888) | Hydration tracker with Apple Watch & widgets |
 
 ---
