@@ -4,6 +4,8 @@ I build multi-agent AI systems and cross-platform applications at **Eyüboğlu E
 
 I design automation pipelines where multiple AI models (Gemini, Claude, GPT) work together to generate, validate, and deploy content autonomously.
 
+🌐 [solvydevelopment.com](https://solvydevelopment.com)
+
 ---
 
 ### 🛠 What I Work With
@@ -41,6 +43,7 @@ I design automation pipelines where multiple AI models (Gemini, Claude, GPT) wor
 |-----|-----------|--------------|
 | **Solvy** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6472479160) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.solvy.solvy) | AI-powered question bank for Turkish university exams |
 | **EYS** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id417375042) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.eyuboglu.eys) | School management system for Eyüboğlu |
+| **Iftar Time** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6758135869) | Islamic companion app · 12 languages · Apple TV |
 | **Suich** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6747198888) | Hydration tracker with Apple Watch & widgets |
 
 ---
@@ -58,6 +61,7 @@ I design automation pipelines where multiple AI models (Gemini, Claude, GPT) wor
 
 ### 📫 Reach Me
 
+[![Website](https://img.shields.io/badge/Website-solvydevelopment.com-0f1923?style=flat&logo=safari&logoColor=white)](https://solvydevelopment.com)
 [![Email](https://img.shields.io/badge/Email-furknataman@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:furknataman@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Furkan_ATAMAN-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/furkan-ataman-6009b4145)
 [![Twitter](https://img.shields.io/badge/Twitter-@FurkanatamanICT-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/FurkanatamanICT)
