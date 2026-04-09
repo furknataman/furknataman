@@ -48,17 +48,6 @@ I design automation pipelines where multiple AI models (Gemini, Claude, GPT) wor
 
 ---
 
-### 📊 GitHub Stats
-
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=furknataman&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=furknataman&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="170" />
-</p>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=furknataman&theme=github-dark-blue&hide_border=true" width="100%" />
-
----
-
 ### 📫 Reach Me
 
 [![Website](https://img.shields.io/badge/Website-solvydevelopment.com-0f1923?style=flat&logo=safari&logoColor=white)](https://solvydevelopment.com)
