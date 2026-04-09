@@ -1,47 +1,63 @@
-## Hi, I'm Furkan ATAMAN
+<a href="https://github.com/furknataman"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+Furkan+ATAMAN;Software+Developer;AI+Orchestrator" alt="Typing SVG" /></a>
 
-**Software Developer & AI Orchestrator**
+I build multi-agent AI systems and cross-platform applications at **Eyüboğlu Educational Institutions**, İstanbul.
 
-I build multi-agent AI systems and cross-platform applications. Currently at Eyüboğlu Educational Institutions, where I design automation pipelines that let multiple AI models work together to generate, validate, and deploy content autonomously.
+I design automation pipelines where multiple AI models (Gemini, Claude, GPT) work together to generate, validate, and deploy content autonomously.
 
-- Working on [Solvy](https://apps.apple.com/app/id6472479160) — AI-powered question bank for Turkish university exams
-- Building with **Flutter**, **Swift**, **Kotlin**, **.NET**, **React**
-- Orchestrating AI workflows with **Claude Code**, **Gemini**, **GPT**, **Cursor**, **Ollama**
-- Creating custom **MCP servers**, **Claude Code skills**, and **multi-agent pipelines**
+---
 
-### Tech Stack
+### 🛠 What I Work With
 
-<p align="left">
-<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
-<a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" height="36" alt="Swift" /></a>
-<a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a>
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a>
-<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="Next.js" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" /></a>
-<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+**AI & Automation**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=flat&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000?style=flat&logo=cursor&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000?style=flat&logo=ollama&logoColor=white)
+![OpenAI](https://img.shields.io/badge/GPT-412991?style=flat&logo=openai&logoColor=white)
+
+**Mobile & Frontend**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Backend & DevOps**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+---
+
+### 📱 Published Apps
+
+| App | Platforms | What it does |
+|-----|-----------|--------------|
+| **Solvy** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6472479160) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.solvy.solvy) | AI-powered question bank for Turkish university exams |
+| **EYS** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id417375042) [![Play Store](https://img.shields.io/badge/Play_Store-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.eyuboglu.eys) | School management system for Eyüboğlu |
+| **Suich** | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6747198888) | Hydration tracker with Apple Watch & widgets |
+
+---
+
+### 📊 GitHub Stats
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=furknataman&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=furknataman&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="170" />
 </p>
 
-### Published Apps
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=furknataman&theme=github-dark-blue&hide_border=true" width="100%" />
 
-| App | Platform | Description |
-|-----|----------|-------------|
-| [Solvy](https://apps.apple.com/app/id6472479160) | [App Store](https://apps.apple.com/app/id6472479160) · [Play Store](https://play.google.com/store/apps/details?id=com.solvy.solvy) | AI-powered question bank for TYT/AYT exams |
-| [EYS](https://apps.apple.com/app/id417375042) | [App Store](https://apps.apple.com/app/id417375042) · [Play Store](https://play.google.com/store/apps/details?id=com.eyuboglu.eys) | School management system for Eyüboğlu |
-| [Suich](https://apps.apple.com/app/id6747198888) | [App Store](https://apps.apple.com/app/id6747198888) | Hydration tracker with Apple Watch & widgets |
+---
 
-### Socials
+### 📫 Reach Me
 
-<p align="left">
-<a href="https://www.github.com/furknataman" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a>
-<a href="https://www.linkedin.com/in/furkan-ataman-6009b4145" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
-<a href="https://www.twitter.com/FurkanatamanICT" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a>
-</p>
+[![Email](https://img.shields.io/badge/Email-furknataman@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:furknataman@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Furkan_ATAMAN-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/furkan-ataman-6009b4145)
+[![Twitter](https://img.shields.io/badge/Twitter-@FurkanatamanICT-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/FurkanatamanICT)
